@@ -37,14 +37,15 @@ jobs:
         run: flutter build apk --release --split-per-abi
 
       # 🔵 Build iOS (IPA)
-      - name: Build iOS IPA (No Co-Design)
-        run: flutter build ios --no-codesign
+      #- name: Build iOS IPA (No Co-Design)
+      #  run: flutter build ios --no-codesign
 
       # 🔵 Release to GitHub
       - name: Push to Releases
         uses: ncipollo/release-action@v1
         with:
-          artifacts: "build/app/outputs/apk/release/*,build/ios/iphoneos/app.ipa"
+          #artifacts: "build/app/outputs/apk/release/*,build/ios/iphoneos/app.ipa"
+          artifacts: "build/app/outputs/apk/release/*
           tag: v1.0.${{ github.run_number }}
           token: ${{ secrets.TOKEN }}
 
