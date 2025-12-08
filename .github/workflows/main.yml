@@ -14,7 +14,7 @@ jobs:
     name: Build & Release
     runs-on: macos-latest
     steps:
-      - # ⬇️ Checkout source
+      # ⬇️ Checkout source
       - uses: actions/checkout@v3
 
       # ⬇️ Setup Java (Android)
