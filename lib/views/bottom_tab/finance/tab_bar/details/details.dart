@@ -14,7 +14,7 @@ class _DetailsState extends State<Details> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: customGradientAppBar(title: 'details'.tr),
+      //appBar: customGradientAppBar(title: 'details'.tr),
       body: Center(child: Text('details'.tr)),
     );
   }

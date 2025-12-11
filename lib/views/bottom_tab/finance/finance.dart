@@ -1,3 +1,5 @@
+import 'package:anjuman_committee/views/bottom_tab/finance/tab_bar/details/details.dart';
+import 'package:anjuman_committee/views/bottom_tab/finance/tab_bar/summary/summary.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
@@ -37,8 +39,9 @@ class _FinanceState extends State<Finance> {
         ),
         body:  TabBarView(
           children: [
-            Center(child: Text('summary'.tr)),
-            Center(child: Text('details'.tr)),
+            //Center(child: Text('summary'.tr)),
+            //Center(child: Text('details'.tr)),
+            Summary(),Details()
           ],
         ),
       ),

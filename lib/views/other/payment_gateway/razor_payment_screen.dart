@@ -5,6 +5,8 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:razorpay_flutter/razorpay_flutter.dart';
 
+import '../../../res/routes/routes_name.dart';
+import '../../../service/biometric_auth/biometric_auth_service.dart';
 import '../../../utils/utils.dart';
 
 class RazorPaymentScreen extends StatefulWidget {
@@ -22,6 +24,8 @@ class _RazorPaymentScreenState extends State<RazorPaymentScreen> {
   @override
   void initState() {
     super.initState();
+    //authInit();
+
     _razorpay = Razorpay();
 
     // Event Listeners
@@ -98,11 +102,18 @@ class _RazorPaymentScreenState extends State<RazorPaymentScreen> {
             MRoundedButton(
               width: 150,
               btnName: 'pay_now'.tr,
-              onPressed: () => openCheckout(),
+              onPressed: () => authInit(),
             ),
           ],
         ),
       ),
     );
+  }
+
+  void authInit() async{
+    bool check = await BiometricAuthService().authenticateLocally();
+    if (check) {
+      openCheckout();
+    }
   }
 }

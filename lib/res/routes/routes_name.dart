@@ -10,5 +10,7 @@ class RoutesName {
   static const String myAnimationScreen = '/my_animation_screen';
   static const String counterScreen = '/counter_screen';
   static const String animatedBoxScreen = '/animated_box_screen';
+  static const String userDetailScreen = '/user_detail_screen';
+  static const String hookScreen = '/hook_screen';
 
 }

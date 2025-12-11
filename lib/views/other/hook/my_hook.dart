@@ -1,10 +1,13 @@
 import 'dart:async';
 import 'dart:convert';
-
 import 'package:anjuman_committee/core/theme/colours/app_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
+import 'package:get/get.dart';
 import 'package:http/http.dart' as http;
+
+import '../../../res/routes/routes_name.dart';
+import '../../../service/app_linking/app_link_service.dart';
 
 /// Commented in Master Branch
 class MyHook extends HookWidget {
@@ -215,7 +218,14 @@ class MyHook extends HookWidget {
         color: Colors.transparent,
         child: InkWell(
           borderRadius: BorderRadius.circular(16),
-          onTap: () {},
+          onTap: () {
+            final userId = user['id'].toString();
+            // Build app link like deep link
+            final link = 'myapp://user?id=$userId';
+            print('App Link: $link');
+            // Use AppLinkService to navigate
+            AppLinkService.handleLink(link);
+          },
           child: Padding(
             padding: const EdgeInsets.all(16),
             child: Row(

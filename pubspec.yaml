@@ -57,7 +57,11 @@ dependencies:
   razorpay_flutter: ^1.4.0
   provider: ^6.1.5+1 # We can store the theme state in a ChangeNotifier &handles reactive updates for theme persistent
   flutter_hooks: ^0.21.2
-  app_links: ^3.4.1
+  app_links: ^6.4.1
+  local_auth: ^2.3.0
+
+
+
 
 dev_dependencies:
   flutter_test:
