@@ -6,6 +6,7 @@ import 'package:get/get.dart';
 import '../../../res/routes/routes_name.dart';
 import '../../../widget/app_bar/custom_gradient_app_bar.dart';
 import 'animated_box.dart';
+import 'christmas_tree_screen.dart';
 
 class MyAnimation extends StatefulWidget {
   const MyAnimation({super.key});
@@ -223,9 +224,13 @@ class _MyAnimationState extends State<MyAnimation>
           return SlideTransition(
             position: slide1,
             child: InkWell(
-              onTap: () => Navigator.push(
+              /*onTap: () => Navigator.push(
                 context, MaterialPageRoute(builder: (context) => AnimatedBox(animationController: _animationController,)),
-              ),
+              ),*/
+              onTap: () =>
+                Navigator.push(
+                  context, MaterialPageRoute(builder: (context) =>ChristmasTreeScreen()),
+                ),
               child: containerBox(
                 [Colors.amber.shade100, Colors.pink.shade200],
                 150,
